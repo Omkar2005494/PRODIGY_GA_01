@@ -1,0 +1,63 @@
+# ============================================================
+# PRODIGY_GA_01 – .gitignore
+# ============================================================
+
+# ── Python ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+MANIFEST
+.eggs/
+
+# ── Virtual environments ─────────────────────────────────────
+.env
+.venv
+env/
+venv/
+ENV/
+
+# ── IDE / Editor ─────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ── Jupyter ──────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Model weights (large binaries – do NOT commit) ───────────
+model/gpt2-finetuned/
+model/gpt2-finetuned-backup/
+model/**/*.bin
+model/**/*.safetensors
+model/**/*.pt
+model/**/*.pth
+
+# ── Hugging Face cache ────────────────────────────────────────
+~/.cache/huggingface/
+
+# ── Trainer artefacts ────────────────────────────────────────
+runs/
+logs/
+wandb/
+mlruns/
+
+# ── Testing ──────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# ── Misc ─────────────────────────────────────────────────────
+*.log
+*.tmp
+*.bak

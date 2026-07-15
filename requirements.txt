@@ -1,0 +1,21 @@
+# ============================================================
+# PRODIGY_GA_01 – GPT-2 Text Generation
+# Requirements (pinned to tested versions)
+# Install: pip install -r requirements.txt
+# ============================================================
+
+# ── Deep Learning ────────────────────────────────────────────
+torch>=2.2.0
+
+# ── Hugging Face Ecosystem ───────────────────────────────────
+transformers>=4.41.0
+datasets>=2.19.0
+accelerate>=0.30.0
+tokenizers>=0.19.0
+
+# ── Web Interface ────────────────────────────────────────────
+gradio>=4.31.0
+
+# ── Utilities ────────────────────────────────────────────────
+numpy>=1.26.0
+tqdm>=4.66.0
